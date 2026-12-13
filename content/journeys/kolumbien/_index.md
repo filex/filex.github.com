@@ -10,8 +10,9 @@ cloudinary_folder: ferndrang/kolumbien
 image_max_edge: 2500
 
 hero_image_tile: "hero_ws.jpg"
-hero_image_ws: "hero_ws.jpg"
-image_position_mobile: "center 30%"
+hero_image_ws: "AF_20160104_8920-2.jpg"
+image_position: "center 9%"
+image_position_mobile: "center 1%"
 
 icon: "icon.svg"
 icon_position: "center 135px"
