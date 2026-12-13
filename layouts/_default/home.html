@@ -83,9 +83,10 @@ header::before {
   right: 0;
   z-index: -1;
   height: 450px;
-  background: url(https://res.cloudinary.com/ferndrang/image/upload/c_crop,g_north,h_0.70,w_1.00/ferndrang/world/hero) no-repeat;
+  /* background: url(https://res.cloudinary.com/ferndrang/image/upload/c_crop,g_north,h_0.70,w_1.00/ferndrang/kolumbien/AF_20160104_8920-2) no-repeat; */
+  background: url(https://res.cloudinary.com/ferndrang/image/upload/ferndrang/world/hero2.webp) no-repeat;
   background-size: cover;
-  background-position: 50% 35%;
+  background-position: 50% 5%;
   filter: brightness(80%);
 }
 
@@ -244,13 +245,20 @@ footer {
   main#pages {
     grid-template-columns: repeat(3, 1fr);
   }
+  header, header::before {
+    height: 550px;
+  }
+  #titlebox h1 {
+    padding-top: 250px;
+  }
+  h1 {
+    font-size: 4.5rem;
+    letter-spacing: 1.2rem;
+  }
 }
 
-/* xl-view 4 column */
-@media (min-width: 2000px) {
-  main#pages {
-    grid-template-columns: repeat(4, 1fr);
-  }
+/* xl header */
+@media (min-width: 1800px) {
   header, header::before {
     height: 650px;
   }
@@ -260,6 +268,12 @@ footer {
   h1 {
     font-size: 4.5rem;
     letter-spacing: 1.2rem;
+  }
+}
+/* xl-view 4 column */
+@media (min-width: 2000px) {
+  main#pages {
+    grid-template-columns: repeat(4, 1fr);
   }
 }
 
@@ -339,6 +353,12 @@ footer {
   }
   header, header::before {
     height: 300px;
+  }
+  header::before {
+    background: url(https://res.cloudinary.com/ferndrang/image/upload/w_1000/ferndrang/world/hero.webp) no-repeat;
+    background-size: cover;
+    background-position: 50% 15%;
+    filter: brightness(80%);
   }
   #titlebox h1 {
     padding-top: 130px;
