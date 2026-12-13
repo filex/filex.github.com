@@ -33,7 +33,7 @@
     {{- $cloudinaryFolder := "" -}}
     {{- $maxEdge := 0 -}}
     {{- if .Page.Parent -}}
-      {{- $journeySlug = .Page.Parent.Params.slug -}}
+      {{- $journeySlug = .Page.Parent.Slug -}}
       {{- $cloudinaryFolder = .Page.Parent.Params.cloudinary_folder -}}
       {{- $maxEdge = int (.Page.Parent.Params.image_max_edge | default 0) -}}
     {{- end -}}

@@ -210,9 +210,9 @@ main#pages {
 }
 
 {{ range where .Site.Pages "Type" "journeys" }}
-{{ if and .Params.slug (eq .Kind "section") }}
-{{ $iconUrl := printf "/%s/icon.svg" .Params.slug }}
-.journey#j-{{ .Params.slug }} h3::before {
+{{ if and .Slug (eq .Kind "section") }}
+{{ $iconUrl := printf "/%s/icon.svg" .Slug }}
+.journey#j-{{ .Slug }} h3::before {
   background: url({{ $iconUrl }}) no-repeat;
   {{ with .Params.tile_icon_css }}{{ . | safeCSS }}{{ end }}
 }
@@ -397,11 +397,11 @@ footer {
 
 <main id="pages">
   {{ range where .Site.Pages "Type" "journeys" }}
-  {{ if and .Params.slug (eq .Kind "section") }}
-  <div class="journey" id="j-{{ .Params.slug }}">
-    <a href="/{{ .Params.slug }}/">
+  {{ if and .Slug (eq .Kind "section") }}
+  <div class="journey" id="j-{{ .Slug }}">
+    <a href="/{{ .Slug }}/">
       {{- $tileImage := .Params.hero_image_tile | default .Params.hero_image_ws -}}
-      {{- $heroURL := partial "cloudinary-url" (dict "filename" $tileImage "journeySlug" .Params.slug "cloudinaryFolder" (.Params.cloudinary_folder | default "") "cloudinaryBase" (site.Params.cloudinaryBaseURL | default "https://res.cloudinary.com/ferndrang/image/upload")) -}}
+      {{- $heroURL := partial "cloudinary-url" (dict "filename" $tileImage "journeySlug" .Slug "cloudinaryFolder" (.Params.cloudinary_folder | default "") "cloudinaryBase" (site.Params.cloudinaryBaseURL | default "https://res.cloudinary.com/ferndrang/image/upload")) -}}
       <img src="{{ $heroURL }}"
            style="object-position: {{ .Params.tile_image_position | default (.Params.image_position | default "center center") }};
                   filter: brightness({{ .Params.image_brightness | default 80 }}%);">
@@ -427,8 +427,8 @@ footer {
     <ul>
       {{ $entries := slice }}
       {{ range .Pages }}
-        {{ if .Params.slug }}
-          {{ $slug := .Params.slug }}
+        {{ if .Slug }}
+          {{ $slug := .Slug }}
           {{ $title := .Params.index_title | default .Title }}
           {{ $entries = $entries | append (dict "title" $title "link" (printf "/%s/" $slug)) }}
           {{ range .Params.index_additions }}
