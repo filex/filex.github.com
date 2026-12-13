@@ -401,8 +401,8 @@ footer {
   <div class="journey" id="j-{{ .Slug }}">
     <a href="/{{ .Slug }}/">
       {{- $tileImage := .Params.hero_image_tile | default .Params.hero_image_ws -}}
-      {{- $heroURL := partial "cloudinary-url" (dict "filename" $tileImage "journeySlug" .Slug "cloudinaryFolder" (.Params.cloudinary_folder | default "") "cloudinaryBase" (site.Params.cloudinaryBaseURL | default "https://res.cloudinary.com/ferndrang/image/upload")) -}}
-      <img src="{{ $heroURL }}"
+      {{- $heroURL := partial "cloudinary-url" (dict "width" "w_1000" "filename" $tileImage "journeySlug" .Slug "cloudinaryFolder" (.Params.cloudinary_folder | default "") "cloudinaryBase" (site.Params.cloudinaryBaseURL | default "https://res.cloudinary.com/ferndrang/image/upload")) -}}
+      <img src="{{ $heroURL }}" loading="lazy"
            style="object-position: {{ .Params.tile_image_position | default (.Params.image_position | default "center center") }};
                   filter: brightness({{ .Params.image_brightness | default 80 }}%);">
       <h3>{{ .Title }}</h3>
