@@ -19,7 +19,7 @@ tile_image_position: "center center"
 icon: "icon.svg"
 icon_position: "center 95px"
 icon_size: "2.8rem"
-tile_icon_css: "background-position: 0 -10px; height: 65px;"
+tile_icon_css: "background-position: 18px -3px; height: 65px;"
 
 body_class: "myanmar"
 map: "map.svg"

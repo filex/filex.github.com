@@ -22,7 +22,7 @@ image_brightness: 90
 icon: "icon.svg"
 icon_position: "center 132px"
 icon_size: "5rem"
-tile_icon_css: "width: 60px;"
+tile_icon_css: "background-position: 0 12px; width: 60px;"
 
 body_class: "namibia"
 map: "map.svg"

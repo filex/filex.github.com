@@ -13,7 +13,7 @@ hero_image_ws: "hero_ws.jpg"
 icon: "icon.svg"
 icon_position: "center 97px"
 icon_size: "3.5rem"
-tile_icon_css: "height: 55px;"
+tile_icon_css: "background-position: 15px 0px; width: 55px;"
 
 body_class: "brasilien"
 map: "map.svg"
