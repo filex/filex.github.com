@@ -2,7 +2,6 @@
 title: "Indio Maíz"
 slug: "nicaragua/indio-maiz"
 date: 2026-12-23
-draft: true
 ---
 
 Wir hatten den Fahrer für den Transfer zur nicaraguanischen Grenze für 8 Uhr morgens bestellt. Wir sind sogar recht gut durchgekommen. Aber erst unterwegs hatten wir die Abfahrtszeiten der Boote nach _El Castillo_ erfahren (und dass es überhaupt Abfahrtszeiten gibt, weil es eine Linienverbindung ist) und dadurch letztlich doch kein gutes Timing gehabt.
