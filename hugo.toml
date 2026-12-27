@@ -1,5 +1,5 @@
 baseURL = "https://www.ferndrang.de/"
-languageCode = "de"
+locale = "de-DE"
 title = "ferndrang"
 disableKinds = ["RSS"]
 buildFuture = true
